@@ -40,6 +40,6 @@ export async function onRequest({ request, env, next }) {
     .on('head > link[rel="canonical"]', { element(el) { if (found) el.setAttribute('href', canonical); else el.remove(); } })
     .on('head', { element(el) { el.append(extraHead, { html: true }); } })
     .on('#homeView', { element(el) { el.setAttribute('hidden', ''); } })
-    .on('#geoView', { element(el) { el.removeAttribute('hidden'); el.setInnerContent(introduction, { html: true }); } })
+    .on('#geoView', { element(el) { el.removeAttribute('hidden'); el.setInnerContent(page.bodyHtml || introduction, { html: true }); } })
     .transform(new Response(asset.body, init));
 }
