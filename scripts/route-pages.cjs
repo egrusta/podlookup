@@ -27,6 +27,27 @@ async function main() {
   assert.deepEqual(Array.from(window.__geoAudit.errors), [], 'Entity integrity audit');
   assert.deepEqual(Array.from(window.__masterDatasetAuditResult.errors), [], 'Catalogue integrity audit');
 
+  const priority = new Set(['finder', 'guides/xros-6-vs-5', 'guides/caliburn-g4-vs-g5', 'methodology', 'about']);
+
+  function staticBody(view, path) {
+    const copy = view.cloneNode(true);
+    copy.querySelectorAll('script, style, iframe, object, embed, form, select, button, input, textarea, label, #podFinderResult')
+      .forEach(node => node.remove());
+    for (const node of copy.querySelectorAll('*')) {
+      for (const attr of [...node.attributes]) {
+        if (attr.name.startsWith('on') || attr.name === 'srcdoc') node.removeAttribute(attr.name);
+      }
+      if (node.hasAttribute('href')) {
+        const url = new URL(node.getAttribute('href'), origin);
+        if (!['https:', 'http:'].includes(url.protocol)) node.removeAttribute('href');
+      }
+    }
+    assert.equal(copy.querySelectorAll('h1').length, 1, path);
+    assert(copy.querySelectorAll('h2').length >= 2, path);
+    assert(copy.textContent.trim().length > 300, path);
+    return copy.innerHTML;
+  }
+
   function render(path) {
     window.history.replaceState(null, '', '?p=' + path);
     window.dispatchEvent(new window.PopStateEvent('popstate'));
@@ -36,7 +57,9 @@ async function main() {
     const intro = (view.querySelector('.geo-answer p') || view.querySelector('article p'))?.textContent.trim() || description;
     const canonical = document.querySelector('link[rel="canonical"]')?.href;
     assert(heading && document.title && description && intro && !view.hidden, 'Incomplete route ' + path);
-    return { canonical, page: { title: document.title, description, heading, intro } };
+    const page = { title: document.title, description, heading, intro };
+    if (priority.has(path)) page.bodyHtml = staticBody(view, path);
+    return { canonical, page };
   }
 
   const pages = {};
