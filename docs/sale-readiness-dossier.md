@@ -96,9 +96,15 @@ Reference: https://github.com/egrusta/podlookup/issues/4
 
 The repository contains an open pre-launch compliance issue #16. It records age-of-sale, product notification, product limits, packaging/warnings, promotional restrictions and supplier evidence as launch gates.
 
-The organic-growth plan is intentionally information-first and states that factual information must not be converted into prohibited promotional marketing. It also records the Government's announced intention for wider advertising and sponsorship restrictions from 1 June 2027.
+**Current official guidance checked 9 December 2026:**
+- CAP/ASA guidance says nicotine-containing e-cigarettes and components that are not licensed as medicines are prohibited from advertising in most online/electronic media. Factual product information may be presented on a marketer's own website and certain controlled non-paid online spaces, but claims must remain factual rather than promotional. The assessment depends on content and context; there is no safe universal list of phrases. Source: https://www.asa.org.uk/advice-online/electronic-cigarettes-factual-vs-promotional-claims.html and https://www.asa.org.uk/advice-online/electronic-cigarettes-media-prohibitions.html
+- CAP/ASA guidance also warns that social posts that can be algorithmically distributed to people who did not specifically seek the information are likely to be prohibited promotional advertising. Do not use paid search, paid social, influencer posts, promotional email or general social posting to acquire PodLookup users by promoting vape products. Source: https://www.asa.org.uk/news/advertising-vaping-products-online.html
+- From 29 October 2026, free distribution/giveaways and substantial discounts for vaping/nicotine products or coupons, where intended or effective to promote those products, are prohibited. Source: https://www.gov.uk/guidance/selling-vaping-and-nicotine-products
+- The Government has announced that wider advertising and sponsorship restrictions for vaping and nicotine products are intended to commence on 1 June 2027; verify commencement regulations and updated guidance before relying on that date. Source: https://healthmedia.blog.gov.uk/2026/06/01/ending-the-advertising-and-sponsorship-of-vaping-and-nicotine-products-from-1-june-2027/
 
-Before a sale or launch, obtain current professional/legal review of the applicable rules and verify all current official guidance. This dossier is not legal advice.
+**Low-risk acquisition direction for this asset:** focus on genuinely useful, non-promotional device-compatibility reference content that users actively search for, with clear sourcing and neutral language. Do not run paid ads, influencer activity, giveaways, discount campaigns or algorithmically distributed promotional social posts. Before publishing or expanding any product-related content, obtain current specialist legal/CAP review; this dossier is not legal advice.
+
+Before a sale or launch, obtain current professional/legal review of the applicable rules and verify all current official guidance.
 
 Reference: https://github.com/egrusta/podlookup/issues/16
 
