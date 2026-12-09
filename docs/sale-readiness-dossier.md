@@ -52,6 +52,8 @@ Observed live page metadata:
 
 **Deployment verification limitation:** the exact Cloudflare Pages deployment commit and deployed asset hash were not independently confirmed in this review. The GitHub workflow successes prove the repository checks for the commit, not by themselves which commit is currently serving production. A separate Cloudflare dashboard or deployment record check is required before sale.
 
+**PR preview evidence (9 December 2026):** the documentation-only sale-dossier branch `4737c747ee4d3be7dd897e3f20fd32fdf29f7a24` received a successful Cloudflare Pages Preview deployment. Preview URLs reported by the deployment bot: `https://2272816b.podlookup.pages.dev` and `https://docs-podlookup-sale-readines.podlookup.pages.dev`. This confirms that the PR branch built and deployed to Preview; it does **not** confirm the Production deployment, production domain ownership, or the deployed production commit.
+
 **Sitemap verification note:** repository XML has 142 unique URLs. One third-party live extraction labelled the sitemap "128 URLs". Treat this as an unresolved live-parser/count discrepancy until the raw production XML is fetched and counted independently. Do not advertise a live URL count from the extractor label.
 
 ## 4. SEO and audience evidence — missing
