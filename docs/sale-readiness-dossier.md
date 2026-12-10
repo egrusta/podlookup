@@ -54,7 +54,7 @@ Observed live page metadata:
 
 **PR preview evidence (9 December 2026):** the documentation-only sale-dossier branch `4737c747ee4d3be7dd897e3f20fd32fdf29f7a24` received a successful Cloudflare Pages Preview deployment. Preview URLs reported by the deployment bot: `https://2272816b.podlookup.pages.dev` and `https://docs-podlookup-sale-readines.podlookup.pages.dev`. This confirms that the PR branch built and deployed to Preview; it does **not** confirm the Production deployment, production domain ownership, or the deployed production commit.
 
-**Sitemap verification note:** repository XML has 142 unique URLs. One third-party live extraction labelled the sitemap "128 URLs". Treat this as an unresolved live-parser/count discrepancy until the raw production XML is fetched and counted independently. Do not advertise a live URL count from the extractor label.
+**Sitemap verification update (10 December 2026):** the raw production XML at `https://podlookup.co.uk/sitemap.xml` was fetched directly and independently counted. It contains 142 unique canonical URLs. The repository `main` sitemap also contains 142 unique canonical URLs, and a URL-set comparison found no live-only or repository-only entries. This resolves the earlier third-party extractor label of "128 URLs"; that label was an extraction/counting discrepancy, not a missing-URL difference. The production sitemap and repository sitemap are aligned by URL set.
 
 ## 4. SEO and audience evidence — missing
 
@@ -137,7 +137,7 @@ Never include passwords, API keys, recovery codes, personal account identifiers 
 ### P1 — Must resolve before making traffic or SEO claims
 1. Verify Cloudflare Web Analytics and Google Search Console access.
 2. Capture 28-day and 3-month reports.
-3. Resolve the production sitemap URL-count discrepancy.
+3. Confirm the Cloudflare Pages Production deployment commit and deployed asset hash.
 4. Verify current indexing and route rendering in Google Search Console.
 5. Record real operating costs and domain/hosting renewal obligations.
 
@@ -163,7 +163,7 @@ Do not use development hours or hypothetical future revenue as proof of market v
 ## 10. Recommended next actions
 
 1. Obtain the current Cloudflare Pages deployment record and confirm deployed commit SHA matches `062b525e`.
-2. Fetch and count the raw live sitemap XML; reconcile it with the repository's 142 URLs.
+2. Sitemap verification completed: raw live XML and repository XML both contain the same 142 unique canonical URLs.
 3. Verify Search Console and Cloudflare Web Analytics without adding paid services.
 4. Review open issues #4 and #16 before any commerce work.
 5. Build a buyer-facing data room only after the above evidence is assembled.
