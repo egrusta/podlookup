@@ -1,0 +1,476 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://podlookup.co.uk/data/api-schema.json",
+  "title": "PodLookup compatibility export (B2B API schema)",
+  "description": "JSON Schema for data/compatibility-export.json, the static, read-only compatibility export of PodLookup (https://podlookup.co.uk/). It documents the recorded dataset as published: 57 devices, 8 platforms, 9 pod products and 1 coil product. Values are copied as recorded; a status of UNKNOWN means manufacturer evidence is not established and must not be replaced by an inferred value. The optional ukCompliance object is a metadata hook for UK vape retailers; it is not present in the current export and its legal-status fields default to UNKNOWN. This schema does not assert any legal or regulatory status.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "name",
+    "source",
+    "origin",
+    "usage",
+    "statusValues",
+    "counts",
+    "fieldNotes",
+    "platforms",
+    "pods",
+    "coils",
+    "devices"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1,
+      "description": "Export format version."
+    },
+    "name": {
+      "type": "string",
+      "description": "Human-readable export name."
+    },
+    "source": {
+      "type": "string",
+      "description": "Where the export was generated from (the MASTER dataset embedded in index.html and the sitemap routes)."
+    },
+    "origin": {
+      "type": "string",
+      "format": "uri",
+      "description": "Canonical site origin."
+    },
+    "usage": {
+      "type": "string",
+      "description": "Usage and UNKNOWN-handling notes."
+    },
+    "statusValues": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "VERIFIED",
+        "UNKNOWN"
+      ],
+      "description": "Meaning of each evidence status value.",
+      "properties": {
+        "VERIFIED": {
+          "type": "string"
+        },
+        "UNKNOWN": {
+          "type": "string"
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "devices",
+        "platforms",
+        "pods",
+        "coils",
+        "devicePlatformStatus",
+        "deviceOhmsStatus"
+      ],
+      "description": "Record counts in this export.",
+      "properties": {
+        "devices": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "platforms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pods": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "coils": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "devicePlatformStatus": {
+          "$ref": "#/$defs/statusCounts"
+        },
+        "deviceOhmsStatus": {
+          "$ref": "#/$defs/statusCounts"
+        }
+      }
+    },
+    "fieldNotes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ohms",
+        "podOhms",
+        "coilOhms"
+      ],
+      "description": "Definitions that keep device, pod and coil resistance specifications separate.",
+      "properties": {
+        "ohms": {
+          "type": "string"
+        },
+        "podOhms": {
+          "type": "string"
+        },
+        "coilOhms": {
+          "type": "string"
+        }
+      }
+    },
+    "platforms": {
+      "type": "array",
+      "description": "Recorded pod platforms (currently 8).",
+      "items": {
+        "$ref": "#/$defs/platform"
+      }
+    },
+    "pods": {
+      "type": "array",
+      "description": "Recorded pod / cartridge products (currently 9).",
+      "items": {
+        "$ref": "#/$defs/pod"
+      }
+    },
+    "coils": {
+      "type": "array",
+      "description": "Recorded replaceable-coil products (currently 1).",
+      "items": {
+        "$ref": "#/$defs/coil"
+      }
+    },
+    "devices": {
+      "type": "array",
+      "description": "Recorded devices (currently 57).",
+      "items": {
+        "$ref": "#/$defs/device"
+      }
+    },
+    "ukCompliance": {
+      "$ref": "#/$defs/ukCompliance",
+      "description": "Optional UK retailer compliance metadata hook. Not present in the current export. Add it only with values the retailer has established; otherwise leave the legal-status fields as UNKNOWN."
+    }
+  },
+  "$defs": {
+    "evidenceStatus": {
+      "type": "string",
+      "enum": [
+        "VERIFIED",
+        "UNKNOWN"
+      ],
+      "description": "VERIFIED: supported by the recorded manufacturer source. UNKNOWN: compatibility information currently unavailable."
+    },
+    "statusCounts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "VERIFIED",
+        "UNKNOWN"
+      ],
+      "properties": {
+        "VERIFIED": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "UNKNOWN": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "resistance": {
+      "type": "string",
+      "pattern": "^[0-9]+(\\.[0-9]+)?Ω$",
+      "description": "Resistance option as recorded, for example \"0.8Ω\"."
+    },
+    "resistanceList": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/resistance"
+      }
+    },
+    "route": {
+      "type": "string",
+      "pattern": "^\\?p=[a-z0-9/-]+$",
+      "description": "Site route relative to https://podlookup.co.uk/, for example \"?p=devices/vaporesso/xros-6\"."
+    },
+    "platformKey": {
+      "type": "string",
+      "enum": [
+        "XROS Pods",
+        "Xlim Pods",
+        "Xlim C Cartridge & Coil System",
+        "Caliburn Original Pods",
+        "Caliburn G / G2 Pods",
+        "Caliburn GPP Pods",
+        "Caliburn A2 Pods",
+        "Caliburn A3 Pods"
+      ],
+      "description": "Key of a recorded platform."
+    },
+    "brand": {
+      "type": "string",
+      "enum": [
+        "Vaporesso",
+        "OXVA",
+        "Uwell"
+      ]
+    },
+    "platform": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "brand",
+        "podOhms",
+        "route",
+        "pods",
+        "coils",
+        "devices"
+      ],
+      "properties": {
+        "key": {
+          "$ref": "#/$defs/platformKey"
+        },
+        "brand": {
+          "$ref": "#/$defs/brand"
+        },
+        "podOhms": {
+          "$ref": "#/$defs/resistanceList",
+          "description": "Pod-available resistance options (a pod specification)."
+        },
+        "coilOhms": {
+          "$ref": "#/$defs/resistanceList",
+          "description": "Replaceable-coil resistance options, where recorded for the platform."
+        },
+        "status": {
+          "$ref": "#/$defs/evidenceStatus",
+          "description": "Platform-level evidence status, where recorded."
+        },
+        "source": {
+          "type": "string",
+          "format": "uri",
+          "description": "Manufacturer source, where recorded."
+        },
+        "route": {
+          "$ref": "#/$defs/route"
+        },
+        "pods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Names of pod products on this platform (see pods[].name)."
+        },
+        "coils": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Names of coil products on this platform (see coils[].name)."
+        },
+        "devices": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Full device names (brand + device) recorded on this platform."
+        }
+      }
+    },
+    "pod": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "brand",
+        "platformKey"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "brand": {
+          "$ref": "#/$defs/brand"
+        },
+        "platformKey": {
+          "$ref": "#/$defs/platformKey"
+        }
+      }
+    },
+    "coil": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "brand",
+        "platformKey",
+        "ohms"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "brand": {
+          "$ref": "#/$defs/brand"
+        },
+        "platformKey": {
+          "$ref": "#/$defs/platformKey"
+        },
+        "ohms": {
+          "$ref": "#/$defs/resistanceList"
+        }
+      }
+    },
+    "device": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "brand",
+        "device",
+        "family",
+        "platform",
+        "platformKey",
+        "platformStatus",
+        "ohms",
+        "ohmsStatus",
+        "podOhms",
+        "note",
+        "source",
+        "deviceRoute",
+        "compatibilityRoute",
+        "platformRoute"
+      ],
+      "properties": {
+        "brand": {
+          "$ref": "#/$defs/brand"
+        },
+        "device": {
+          "type": "string",
+          "description": "Model name without the brand."
+        },
+        "family": {
+          "type": "string",
+          "enum": [
+            "XROS",
+            "XLIM",
+            "Caliburn"
+          ]
+        },
+        "platform": {
+          "type": "string",
+          "description": "Recorded platform description. Empty string when platformStatus is UNKNOWN."
+        },
+        "platformKey": {
+          "description": "Recorded platform key, or an empty string when platformStatus is UNKNOWN.",
+          "oneOf": [
+            {
+              "$ref": "#/$defs/platformKey"
+            },
+            {
+              "type": "string",
+              "const": ""
+            }
+          ]
+        },
+        "platformStatus": {
+          "$ref": "#/$defs/evidenceStatus"
+        },
+        "ohms": {
+          "$ref": "#/$defs/resistanceList",
+          "description": "Device-supported resistance options (a device specification)."
+        },
+        "ohmsStatus": {
+          "$ref": "#/$defs/evidenceStatus"
+        },
+        "podOhms": {
+          "$ref": "#/$defs/resistanceList",
+          "description": "Pod-available resistance options (a pod specification). A device's supported set is never presented as the set of pods available."
+        },
+        "coilOhms": {
+          "$ref": "#/$defs/resistanceList",
+          "description": "Replaceable-coil resistance options, where recorded for the device."
+        },
+        "note": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri",
+          "description": "Recorded manufacturer source."
+        },
+        "deviceRoute": {
+          "$ref": "#/$defs/route"
+        },
+        "compatibilityRoute": {
+          "$ref": "#/$defs/route"
+        },
+        "platformRoute": {
+          "description": "Platform route, or null when platformStatus is UNKNOWN.",
+          "oneOf": [
+            {
+              "$ref": "#/$defs/route"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ukCompliance": {
+          "$ref": "#/$defs/ukCompliance",
+          "description": "Optional per-device UK compliance metadata hook (retailer-supplied)."
+        }
+      },
+      "if": {
+        "properties": {
+          "platformStatus": {
+            "const": "UNKNOWN"
+          }
+        },
+        "required": [
+          "platformStatus"
+        ]
+      },
+      "then": {
+        "properties": {
+          "platformKey": {
+            "const": ""
+          },
+          "platformRoute": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    "ukCompliance": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Optional UK compliance metadata hook for retailers. PodLookup does not determine legal status: fields default to UNKNOWN until the retailer configures a value it has established. Nothing here is legal advice or a statement of compliance.",
+      "properties": {
+        "tobaccoAndVapesAct2027Status": {
+          "type": "string",
+          "default": "UNKNOWN",
+          "enum": [
+            "UNKNOWN",
+            "[PLACEHOLDER]"
+          ],
+          "description": "Retailer-configurable status hook for the UK Tobacco and Vapes Act provisions taking effect from 2027. Default UNKNOWN (not established). The retailer may extend this enum in its own copy with statuses it has verified; PodLookup does not infer or assert a status."
+        },
+        "ageRestriction": {
+          "type": "string",
+          "const": "18+",
+          "default": "18+",
+          "description": "Age restriction notice shown to shoppers. Fixed at 18+."
+        },
+        "dutyBand": {
+          "type": "string",
+          "default": "UNKNOWN",
+          "description": "Retailer-configurable UK Vaping Products Duty band hook. Default UNKNOWN (not established). Use a band only when the retailer has established it; otherwise keep UNKNOWN."
+        },
+        "note": {
+          "type": "string",
+          "description": "Optional free-text retailer note. Not validated by PodLookup."
+        }
+      }
+    }
+  }
+}

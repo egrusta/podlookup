@@ -12,6 +12,11 @@ async function main() {
   const paths = [...sitemap.window.document.querySelectorAll('loc')]
     .map(el => new URL(el.textContent).searchParams.get('p')).filter(Boolean).sort();
   sitemap.window.close();
+  // Legal, disclosure and B2B pages are crawlable routes linked from the footer but
+  // deliberately kept out of sitemap.xml; they still get full server-rendered pages.
+  const extraPaths = ['affiliate-disclosure', 'b2b-widget', 'privacy', 'terms'];
+  paths.push(...extraPaths.filter(extra => !paths.includes(extra)));
+  paths.sort();
 
   const dom = new JSDOM(fs.readFileSync('index.html', 'utf8'), {
     url: origin,
@@ -26,8 +31,6 @@ async function main() {
   // Keep full-catalogue diagnostics in every build check, off the visitor's startup path.
   assert.deepEqual(Array.from(window.__geoAudit.errors), [], 'Entity integrity audit');
   assert.deepEqual(Array.from(window.__masterDatasetAuditResult.errors), [], 'Catalogue integrity audit');
-
-  const priority = new Set(['finder', 'guides/xros-6-vs-5', 'guides/caliburn-g4-vs-g5', 'methodology', 'about']);
 
   function staticBody(view, path) {
     const copy = view.cloneNode(true);
@@ -48,6 +51,38 @@ async function main() {
     return copy.innerHTML;
   }
 
+  // Structured data exactly as the client writes it after rendering the route, stored
+  // so functions/index.js can serve the same nodes before any JavaScript runs.
+  const schemaIds = ['product-schema', 'faq-schema', 'site-schema', 'geo-schema'];
+  function isEmptyLd(value) {
+    if (Array.isArray(value)) return value.length === 0 || value.every(isEmptyLd);
+    if (value && typeof value === 'object') return Object.keys(value).length === 0;
+    return false;
+  }
+  function hasInvalidProduct(value) {
+    if (Array.isArray(value)) return value.some(hasInvalidProduct);
+    if (!value || typeof value !== 'object') return false;
+    const types = [].concat(value['@type'] || []);
+    if (types.includes('Product') && !(value.offers || value.review || value.aggregateRating)) return true;
+    return Object.values(value).some(hasInvalidProduct);
+  }
+  function routeSchemas(path) {
+    const out = {};
+    for (const id of schemaIds) {
+      const el = document.getElementById(id);
+      assert(el, 'Missing #' + id);
+      const value = JSON.parse(el.textContent);
+      assert(!isEmptyLd(value), 'Empty JSON-LD #' + id + ' on ' + path);
+      assert(!hasInvalidProduct(value), 'Product JSON-LD without offers/review/aggregateRating in #' + id + ' on ' + path);
+      out[id] = value;
+    }
+    return out;
+  }
+  function routeOgImage() {
+    const el = document.head.querySelector('meta[property="og:image"]');
+    return el ? el.getAttribute('content') : '';
+  }
+
   function render(path) {
     window.history.replaceState(null, '', '?p=' + path);
     window.dispatchEvent(new window.PopStateEvent('popstate'));
@@ -58,10 +93,16 @@ async function main() {
     const canonical = document.querySelector('link[rel="canonical"]')?.href;
     assert(heading && document.title && description && intro && !view.hidden, 'Incomplete route ' + path);
     const page = { title: document.title, description, heading, intro };
-    if (priority.has(path)) page.bodyHtml = staticBody(view, path);
+    // The not-found view is intentionally short; only real routes get a full body.
+    if (path !== 'unlisted-reference-route') page.bodyHtml = staticBody(view, path);
+    const ogImage = routeOgImage();
+    if (ogImage) page.ogImage = ogImage;
+    page.schema = routeSchemas(path);
     return { canonical, page };
   }
 
+  const home = { ogImage: routeOgImage(), schema: routeSchemas('/') };
+  assert(home.ogImage, 'Homepage og:image missing');
   const pages = {};
   const families = new Set();
   for (const path of paths) {
@@ -89,7 +130,7 @@ async function main() {
   assert.equal(missing.canonical, undefined);
   assert.match(document.querySelector('meta[name="robots"]').content, /noindex/);
   window.close();
-  const json = JSON.stringify({ pages, aliases, missing: missing.page }, null, 2) + '\n';
+  const json = JSON.stringify({ pages, aliases, missing: missing.page, home }, null, 2) + '\n';
   if (process.argv.includes('--check')) {
     assert.equal(fs.readFileSync(output, 'utf8'), json, 'Regenerate route pages with npm run generate:routes');
   } else {
