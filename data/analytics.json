@@ -1,0 +1,7 @@
+{
+  "note": "Analytics config hook for Cloudflare Web Analytics or GA4. Disabled by default: while enabled is false, or while provider is none, or while the selected provider's token/ID is still [PLACEHOLDER], functions/index.js injects no analytics script and no external analytics request is made. To enable after deploy: set enabled to true, set provider to cloudflare or ga4, and replace the matching [PLACEHOLDER] with the real Cloudflare Web Analytics token or GA4 measurement ID (G-...). Never commit account passwords or API keys here. Update the Privacy Policy and review PECR/UK GDPR consent before enabling analytics.",
+  "enabled": false,
+  "provider": "none",
+  "cloudflareWebAnalyticsToken": "[PLACEHOLDER]",
+  "ga4MeasurementId": "[PLACEHOLDER]"
+}
