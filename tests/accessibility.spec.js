@@ -1,17 +1,18 @@
 const { test, expect } = require('@playwright/test');
 
 test('privacy copy matches the removed email signup', async ({ page }) => {
-  await page.goto('/');
-  await page.locator('[data-info="privacy"]').click();
-  await expect(page.locator('#modalContent')).not.toContainText('basket and email signup');
-  await expect(page.locator('#modalContent')).toContainText('does not collect email addresses');
+  // Privacy is now a crawlable reference route instead of the information dialog.
+  await page.goto('/?p=privacy');
+  await expect(page.locator('#geoView')).not.toContainText('basket and email signup');
+  await expect(page.locator('#geoView')).toContainText('create accounts or collect email addresses');
 });
 
 test('information dialog has a name, traps focus and restores its opener', async ({ page }) => {
   await page.goto('/');
-  const opener = page.locator('[data-info="privacy"]');
+  // The Privacy footer link now opens the ?p=privacy route; Contact still opens the information dialog.
+  const opener = page.locator('[data-info="contact"]');
   await opener.click();
-  const modal = page.getByRole('dialog', { name: 'Privacy', exact: true });
+  const modal = page.getByRole('dialog', { name: 'Contact', exact: true });
   await expect(modal).toBeVisible();
   await expect(page.locator('#modalClose')).toBeFocused();
   await page.keyboard.press('Shift+Tab');

@@ -27,7 +27,9 @@ const rows = [...html.matchAll(/data-ns-device="([^"]+)"/g)].map(x => x[1]);
 assert.equal(rows.length, 57, 'Expected 57 static device records');
 assert.equal(new Set(rows).size, rows.length, 'Duplicate static device row');
 const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(x => x[1]);
-assert.equal(urls.length, 142, 'Expected 142 sitemap URLs');
+assert.equal(urls.length, 146, 'Expected 146 sitemap URLs (142 reference URLs plus privacy, terms, affiliate-disclosure and b2b-widget)');
+for (const route of ['privacy', 'terms', 'affiliate-disclosure', 'b2b-widget'])
+  assert(urls.includes('https://podlookup.co.uk/?p=' + route), 'Missing sitemap route: ' + route);
 assert.equal(new Set(urls).size, urls.length, 'Duplicate sitemap URLs');
 // Reject malformed, off-domain, duplicate or future-dated sitemap entries.
 assert.match(xml, /<urlset\b/, 'Missing sitemap urlset root');
@@ -76,4 +78,4 @@ for (const url of guideRoutes) {
     'Guide missing crawlable HTML link: ' + route);
 }
 assert.match(html, /"UNKNOWN"/, 'UNKNOWN reference state missing');
-console.log('PASS: 57 unique static devices, 142 unique sitemap URLs, seven legacy Caliburn routes.');
+console.log('PASS: 57 unique static devices, ' + urls.length + ' unique sitemap URLs, seven legacy Caliburn routes.');

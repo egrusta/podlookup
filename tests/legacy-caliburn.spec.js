@@ -17,7 +17,7 @@ test('legacy Caliburn references have static fallback links, sitemap entries and
     expect(sitemap).toContain('?p=compatibility/uwell/' + slug + '</loc>');
     expect(llms).toContain('?p=devices/uwell/' + slug + ')');
   }
-  expect((sitemap.match(/<loc>/g) || []).length).toBe(142);
+  expect((sitemap.match(/<loc>/g) || []).length).toBe(146);
 });
 
 test('new legacy routes render without asserting a verified pod platform', async ({ page }) => {
