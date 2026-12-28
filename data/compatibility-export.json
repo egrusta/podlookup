@@ -1,0 +1,1554 @@
+{
+  "schemaVersion": 1,
+  "name": "PodLookup compatibility export",
+  "source": "Generated from the MASTER dataset embedded in index.html (the site's source of truth) and the routes listed in sitemap.xml.",
+  "origin": "https://podlookup.co.uk/",
+  "usage": "Static, read-only copy for buyer evaluation and embed previews. Regenerate it whenever MASTER changes. Values are copied as recorded; a status of UNKNOWN means manufacturer evidence is not established and must not be replaced by an inferred value.",
+  "statusValues": {
+    "VERIFIED": "Supported by the recorded manufacturer source.",
+    "UNKNOWN": "Compatibility information currently unavailable."
+  },
+  "counts": {
+    "devices": 57,
+    "platforms": 8,
+    "pods": 9,
+    "coils": 1,
+    "devicePlatformStatus": {
+      "VERIFIED": 50,
+      "UNKNOWN": 7
+    },
+    "deviceOhmsStatus": {
+      "VERIFIED": 23,
+      "UNKNOWN": 34
+    }
+  },
+  "fieldNotes": {
+    "ohms": "Device-supported resistance options (a device specification).",
+    "podOhms": "Pod-available resistance options (a pod specification). A device's supported set is never presented as the set of pods available.",
+    "coilOhms": "Replaceable-coil resistance options, where the platform uses separate coils."
+  },
+  "platforms": [
+    {
+      "key": "XROS Pods",
+      "brand": "Vaporesso",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "route": "?p=platforms/xros-pods",
+      "pods": [
+        "Vaporesso XROS Pods"
+      ],
+      "coils": [],
+      "devices": [
+        "Vaporesso XROS 6",
+        "Vaporesso XROS 6 Mini",
+        "Vaporesso XROS PRO 2",
+        "Vaporesso XROS 5",
+        "Vaporesso XROS 5 Mini",
+        "Vaporesso XROS 4",
+        "Vaporesso XROS 4 Mini",
+        "Vaporesso XROS 3"
+      ]
+    },
+    {
+      "key": "Xlim Pods",
+      "brand": "OXVA",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "route": "?p=platforms/xlim-pods",
+      "pods": [
+        "OXVA XLIM Top Fill Cartridge",
+        "OXVA XLIM V2 Cartridge"
+      ],
+      "coils": [],
+      "devices": [
+        "OXVA Xlim Pro",
+        "OXVA Xlim Pro 2",
+        "OXVA Xlim SE",
+        "OXVA Xlim SQ Pro",
+        "OXVA Xlim Classic",
+        "OXVA Xlim GO",
+        "OXVA Xlim SE 2",
+        "OXVA Xlim SQ",
+        "OXVA Xlim Crystal",
+        "OXVA Xlim POD"
+      ]
+    },
+    {
+      "key": "Xlim C Cartridge & Coil System",
+      "brand": "OXVA",
+      "podOhms": [],
+      "coilOhms": [
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "route": "?p=platforms/xlim-c-cartridge-coil-system",
+      "pods": [
+        "OXVA XLIM C Cartridge"
+      ],
+      "coils": [
+        "OXVA XLIM C Coils"
+      ],
+      "devices": [
+        "OXVA Xlim C"
+      ]
+    },
+    {
+      "key": "Caliburn G / G2 Pods",
+      "brand": "Uwell",
+      "podOhms": [],
+      "coilOhms": [
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "route": "?p=platforms/caliburn-g-g2-pods",
+      "pods": [
+        "Uwell Caliburn G / G2 Pods"
+      ],
+      "coils": [],
+      "devices": [
+        "Uwell Caliburn G2"
+      ]
+    },
+    {
+      "key": "Caliburn GPP Pods",
+      "brand": "Uwell",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "status": "VERIFIED",
+      "source": "https://www.myuwell.com/news/new-products/uwell-launches-gpp-alpha-cartridge-up-to-17-refills-with-consistent-flavor",
+      "route": "?p=platforms/caliburn-gpp-pods",
+      "pods": [
+        "Uwell Caliburn GPP Pods"
+      ],
+      "coils": [],
+      "devices": [
+        "Uwell Caliburn G3",
+        "Uwell Caliburn GK3",
+        "Uwell Caliburn GK3 Tenet",
+        "Uwell Caliburn G5 Lite KOKO",
+        "Uwell Caliburn G5 Lite",
+        "Uwell Caliburn G5 Lite SE",
+        "Uwell Caliburn G4 Pro KOKO",
+        "Uwell Caliburn G4 Classic",
+        "Uwell Caliburn G4 Pro",
+        "Uwell Caliburn G4",
+        "Uwell Caliburn G4 Mini",
+        "Uwell Caliburn G3 Pro KOKO",
+        "Uwell Caliburn G3 Lite KOKO",
+        "Uwell Caliburn G3 Pro",
+        "Uwell Caliburn G3 Lite",
+        "Uwell Caliburn G3 ECO",
+        "Uwell Caliburn G5 KOKO",
+        "Uwell Caliburn G5",
+        "Uwell Caliburn G5 Pro",
+        "Uwell Caliburn G5 Vision",
+        "Uwell Caliburn Air",
+        "Uwell Caliburn Air R"
+      ]
+    },
+    {
+      "key": "Caliburn A2 Pods",
+      "brand": "Uwell",
+      "podOhms": [
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "route": "?p=platforms/caliburn-a2-pods",
+      "pods": [
+        "Uwell Caliburn A2 Pods"
+      ],
+      "coils": [],
+      "devices": [
+        "Uwell Caliburn A2",
+        "Uwell Caliburn A2S",
+        "Uwell Caliburn AK2"
+      ]
+    },
+    {
+      "key": "Caliburn Original Pods",
+      "brand": "Uwell",
+      "podOhms": [],
+      "route": "?p=platforms/caliburn-original-pods",
+      "pods": [
+        "Uwell Caliburn Original Pods"
+      ],
+      "coils": [],
+      "devices": [
+        "Uwell Caliburn"
+      ]
+    },
+    {
+      "key": "Caliburn A3 Pods",
+      "brand": "Uwell",
+      "podOhms": [
+        "0.8Ω",
+        "1.0Ω"
+      ],
+      "route": "?p=platforms/caliburn-a3-pods",
+      "pods": [
+        "Uwell Caliburn A3 Pods"
+      ],
+      "coils": [],
+      "devices": [
+        "Uwell Caliburn A3",
+        "Uwell Caliburn A3S",
+        "Uwell Caliburn AK3",
+        "Uwell Caliburn AZ3"
+      ]
+    }
+  ],
+  "pods": [
+    {
+      "name": "Vaporesso XROS Pods",
+      "brand": "Vaporesso",
+      "platformKey": "XROS Pods"
+    },
+    {
+      "name": "OXVA XLIM Top Fill Cartridge",
+      "brand": "OXVA",
+      "platformKey": "Xlim Pods"
+    },
+    {
+      "name": "OXVA XLIM V2 Cartridge",
+      "brand": "OXVA",
+      "platformKey": "Xlim Pods"
+    },
+    {
+      "name": "OXVA XLIM C Cartridge",
+      "brand": "OXVA",
+      "platformKey": "Xlim C Cartridge & Coil System"
+    },
+    {
+      "name": "Uwell Caliburn G / G2 Pods",
+      "brand": "Uwell",
+      "platformKey": "Caliburn G / G2 Pods"
+    },
+    {
+      "name": "Uwell Caliburn GPP Pods",
+      "brand": "Uwell",
+      "platformKey": "Caliburn GPP Pods"
+    },
+    {
+      "name": "Uwell Caliburn A2 Pods",
+      "brand": "Uwell",
+      "platformKey": "Caliburn A2 Pods"
+    },
+    {
+      "name": "Uwell Caliburn Original Pods",
+      "brand": "Uwell",
+      "platformKey": "Caliburn Original Pods"
+    },
+    {
+      "name": "Uwell Caliburn A3 Pods",
+      "brand": "Uwell",
+      "platformKey": "Caliburn A3 Pods"
+    }
+  ],
+  "coils": [
+    {
+      "name": "OXVA XLIM C Coils",
+      "brand": "OXVA",
+      "platformKey": "Xlim C Cartridge & Coil System",
+      "ohms": [
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ]
+    }
+  ],
+  "devices": [
+    {
+      "brand": "Vaporesso",
+      "device": "XROS 6",
+      "family": "XROS",
+      "platform": "XROS Pods (2 ml, top-fill)",
+      "platformKey": "XROS Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "Uses the shared XROS pod platform. Vaporesso lists all five resistance options and 2 ml pod versions for the UK TPD market.",
+      "source": "https://www.vaporesso.com/series-product/xros-series/xros6",
+      "deviceRoute": "?p=devices/vaporesso/xros-6",
+      "compatibilityRoute": "?p=compatibility/vaporesso/xros-6",
+      "platformRoute": "?p=platforms/xros-pods"
+    },
+    {
+      "brand": "Vaporesso",
+      "device": "XROS 6 Mini",
+      "family": "XROS",
+      "platform": "XROS Pods (2 ml, top-fill)",
+      "platformKey": "XROS Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "Uses the shared XROS pod platform. Vaporesso lists all five resistance options and 2 ml pod versions for the UK TPD market.",
+      "source": "https://www.vaporesso.com/series-product/xros-series/xros6-mini",
+      "deviceRoute": "?p=devices/vaporesso/xros-6-mini",
+      "compatibilityRoute": "?p=compatibility/vaporesso/xros-6-mini",
+      "platformRoute": "?p=platforms/xros-pods"
+    },
+    {
+      "brand": "Vaporesso",
+      "device": "XROS PRO 2",
+      "family": "XROS",
+      "platform": "XROS Pods (2 ml, top-fill)",
+      "platformKey": "XROS Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.4Ω",
+        "0.6Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "Uses the shared XROS pod platform. The model-specific Vaporesso specifications list 0.4Ω and 0.6Ω device options; other XROS pod resistances are not asserted as device-supported here.",
+      "source": "https://www.vaporesso.com/series-product/xros-series/xros-pro2",
+      "deviceRoute": "?p=devices/vaporesso/xros-pro-2",
+      "compatibilityRoute": "?p=compatibility/vaporesso/xros-pro-2",
+      "platformRoute": "?p=platforms/xros-pods"
+    },
+    {
+      "brand": "Vaporesso",
+      "device": "XROS 5",
+      "family": "XROS",
+      "platform": "XROS Pods (2 ml, top-fill)",
+      "platformKey": "XROS Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "Runs the shared XROS pod platform used by the XROS 6, XROS 6 Mini, XROS PRO 2, XROS 5 Mini, XROS 4, XROS 4 Mini and XROS 3. Device-supported resistance options can differ by model.",
+      "source": "https://www.vaporesso.com/series-product/xros-series/xros5",
+      "deviceRoute": "?p=devices/vaporesso/xros-5",
+      "compatibilityRoute": "?p=compatibility/vaporesso/xros-5",
+      "platformRoute": "?p=platforms/xros-pods"
+    },
+    {
+      "brand": "Vaporesso",
+      "device": "XROS 5 Mini",
+      "family": "XROS",
+      "platform": "XROS Pods (2 ml, top-fill)",
+      "platformKey": "XROS Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "Shares the XROS pod platform with XROS 5. Shared pod compatibility does not imply identical device specifications.",
+      "source": "https://www.vaporesso.com/series-product/xros-series/xros5-mini",
+      "deviceRoute": "?p=devices/vaporesso/xros-5-mini",
+      "compatibilityRoute": "?p=compatibility/vaporesso/xros-5-mini",
+      "platformRoute": "?p=platforms/xros-pods"
+    },
+    {
+      "brand": "Vaporesso",
+      "device": "XROS 4",
+      "family": "XROS",
+      "platform": "XROS Pods (2 ml, top-fill)",
+      "platformKey": "XROS Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "Shares the XROS pod platform with the whole XROS family.",
+      "source": "https://www.vaporesso.com/series-product/xros-series/xros4",
+      "deviceRoute": "?p=devices/vaporesso/xros-4",
+      "compatibilityRoute": "?p=compatibility/vaporesso/xros-4",
+      "platformRoute": "?p=platforms/xros-pods"
+    },
+    {
+      "brand": "Vaporesso",
+      "device": "XROS 4 Mini",
+      "family": "XROS",
+      "platform": "XROS Pods (2 ml, top-fill)",
+      "platformKey": "XROS Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "Shares the XROS pod platform with the whole XROS family.",
+      "source": "https://www.vaporesso.com/series-product/xros-series/xros4-mini",
+      "deviceRoute": "?p=devices/vaporesso/xros-4-mini",
+      "compatibilityRoute": "?p=compatibility/vaporesso/xros-4-mini",
+      "platformRoute": "?p=platforms/xros-pods"
+    },
+    {
+      "brand": "Vaporesso",
+      "device": "XROS 3",
+      "family": "XROS",
+      "platform": "XROS Pods (2 ml, top-fill)",
+      "platformKey": "XROS Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.6Ω",
+        "1.0Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "An older generation, but Vaporesso states the XROS pod platform is compatible with the entire XROS series.",
+      "source": "https://www.vaporesso.com/series-product/xros-series/xros3",
+      "deviceRoute": "?p=devices/vaporesso/xros-3",
+      "compatibilityRoute": "?p=compatibility/vaporesso/xros-3",
+      "platformRoute": "?p=platforms/xros-pods"
+    },
+    {
+      "brand": "OXVA",
+      "device": "Xlim Pro",
+      "family": "XLIM",
+      "platform": "Xlim Pods (2 ml)",
+      "platformKey": "Xlim Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "Takes the standard XLIM cartridge platform; XLIM C is separate. OXVA limits the 0.4Ω Top Fill variant to XLIM Pro, SQ Pro, SE 2, GO and Classic.",
+      "source": "https://www.oxva.com/pages/xlim_pro",
+      "deviceRoute": "?p=devices/oxva/xlim-pro",
+      "compatibilityRoute": "?p=compatibility/oxva/xlim-pro",
+      "platformRoute": "?p=platforms/xlim-pods"
+    },
+    {
+      "brand": "OXVA",
+      "device": "Xlim Pro 2",
+      "family": "XLIM",
+      "platform": "Xlim Pods (2 ml)",
+      "platformKey": "Xlim Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "Takes the standard XLIM cartridge platform. OXVA's specific 0.4Ω Top Fill compatibility list does not name the Pro 2, so PodLookup does not confirm that particular variant for this model; XLIM C is separate.",
+      "source": "https://www.oxva.com/pages/xlim-pro-2",
+      "deviceRoute": "?p=devices/oxva/xlim-pro-2",
+      "compatibilityRoute": "?p=compatibility/oxva/xlim-pro-2",
+      "platformRoute": "?p=platforms/xlim-pods"
+    },
+    {
+      "brand": "OXVA",
+      "device": "Xlim SE",
+      "family": "XLIM",
+      "platform": "Xlim Pods (2 ml)",
+      "platformKey": "Xlim Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "Ships with an XLIM V2 cartridge and uses the standard XLIM platform. The 0.4Ω Top Fill variant is not listed by OXVA for this model; XLIM C is separate.",
+      "source": "https://www.oxva.com/pages/faq",
+      "deviceRoute": "?p=devices/oxva/xlim-se",
+      "compatibilityRoute": "?p=compatibility/oxva/xlim-se",
+      "platformRoute": "?p=platforms/xlim-pods"
+    },
+    {
+      "brand": "OXVA",
+      "device": "Xlim SQ Pro",
+      "family": "XLIM",
+      "platform": "Xlim Pods (2 ml)",
+      "platformKey": "Xlim Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "Shares the standard XLIM cartridge platform despite the different body shape. OXVA lists the 0.4Ω Top Fill variant for SQ Pro; XLIM C is separate.",
+      "source": "https://www.oxva.com/pages/faq",
+      "deviceRoute": "?p=devices/oxva/xlim-sq-pro",
+      "compatibilityRoute": "?p=compatibility/oxva/xlim-sq-pro",
+      "platformRoute": "?p=platforms/xlim-pods"
+    },
+    {
+      "brand": "OXVA",
+      "device": "Xlim Classic",
+      "family": "XLIM",
+      "platform": "Xlim Pods (2 ml)",
+      "platformKey": "Xlim Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "OXVA lists XLIM Classic as compatible with standard XLIM cartridges. Device resistance options remain UNKNOWN. The 0.4Ω Top Fill cartridge is limited by OXVA to Pro, SQ Pro, SE 2, GO and Classic.",
+      "source": "https://www.oxva.com/pages/faq",
+      "deviceRoute": "?p=devices/oxva/xlim-classic",
+      "compatibilityRoute": "?p=compatibility/oxva/xlim-classic",
+      "platformRoute": "?p=platforms/xlim-pods"
+    },
+    {
+      "brand": "OXVA",
+      "device": "Xlim GO",
+      "family": "XLIM",
+      "platform": "Xlim Pods (2 ml)",
+      "platformKey": "Xlim Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "OXVA lists XLIM GO as compatible with standard XLIM cartridges. Device resistance options remain UNKNOWN. The 0.4Ω Top Fill cartridge is limited by OXVA to Pro, SQ Pro, SE 2, GO and Classic.",
+      "source": "https://www.oxva.com/pages/faq",
+      "deviceRoute": "?p=devices/oxva/xlim-go",
+      "compatibilityRoute": "?p=compatibility/oxva/xlim-go",
+      "platformRoute": "?p=platforms/xlim-pods"
+    },
+    {
+      "brand": "OXVA",
+      "device": "Xlim SE 2",
+      "family": "XLIM",
+      "platform": "Xlim Pods (2 ml)",
+      "platformKey": "Xlim Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "OXVA lists XLIM SE 2 as compatible with standard XLIM cartridges. Device resistance options remain UNKNOWN. The 0.4Ω Top Fill cartridge is limited by OXVA to Pro, SQ Pro, SE 2, GO and Classic.",
+      "source": "https://www.oxva.com/pages/faq",
+      "deviceRoute": "?p=devices/oxva/xlim-se-2",
+      "compatibilityRoute": "?p=compatibility/oxva/xlim-se-2",
+      "platformRoute": "?p=platforms/xlim-pods"
+    },
+    {
+      "brand": "OXVA",
+      "device": "Xlim SQ",
+      "family": "XLIM",
+      "platform": "Xlim Pods (2 ml)",
+      "platformKey": "Xlim Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "OXVA lists XLIM SQ as compatible with standard XLIM cartridges. Device resistance options remain UNKNOWN. The 0.4Ω Top Fill cartridge is not included in OXVA's restricted compatibility list for this model.",
+      "source": "https://www.oxva.com/pages/faq",
+      "deviceRoute": "?p=devices/oxva/xlim-sq",
+      "compatibilityRoute": "?p=compatibility/oxva/xlim-sq",
+      "platformRoute": "?p=platforms/xlim-pods"
+    },
+    {
+      "brand": "OXVA",
+      "device": "Xlim Crystal",
+      "family": "XLIM",
+      "platform": "Xlim Pods (2 ml)",
+      "platformKey": "Xlim Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "OXVA lists XLIM Crystal as compatible with standard XLIM cartridges. Device resistance options remain UNKNOWN. The 0.4Ω Top Fill cartridge is not included in OXVA's restricted compatibility list for this model.",
+      "source": "https://www.oxva.com/pages/faq",
+      "deviceRoute": "?p=devices/oxva/xlim-crystal",
+      "compatibilityRoute": "?p=compatibility/oxva/xlim-crystal",
+      "platformRoute": "?p=platforms/xlim-pods"
+    },
+    {
+      "brand": "OXVA",
+      "device": "Xlim POD",
+      "family": "XLIM",
+      "platform": "Xlim Pods (2 ml)",
+      "platformKey": "Xlim Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "OXVA lists XLIM POD as compatible with standard XLIM cartridges. Device resistance options remain UNKNOWN. The 0.4Ω Top Fill cartridge is not included in OXVA's restricted compatibility list for this model.",
+      "source": "https://www.oxva.com/pages/faq",
+      "deviceRoute": "?p=devices/oxva/xlim-pod",
+      "compatibilityRoute": "?p=compatibility/oxva/xlim-pod",
+      "platformRoute": "?p=platforms/xlim-pods"
+    },
+    {
+      "brand": "OXVA",
+      "device": "Xlim C",
+      "family": "XLIM",
+      "platform": "Xlim C Cartridge & Coil System (2 ml)",
+      "platformKey": "Xlim C Cartridge & Coil System",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [],
+      "coilOhms": [
+        "0.6Ω",
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "OXVA's official XLIM C page specifies a 2 ml cartridge with replaceable XLIM C coils in 0.6Ω, 0.8Ω and 1.2Ω options. XLIM C uses its own cartridge-and-coil system, not standard XLIM integrated-coil pods.",
+      "source": "https://www.oxva.com/pages/xlimc",
+      "deviceRoute": "?p=devices/oxva/xlim-c",
+      "compatibilityRoute": "?p=compatibility/oxva/xlim-c",
+      "platformRoute": "?p=platforms/xlim-c-cartridge-coil-system"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn",
+      "family": "Caliburn",
+      "platform": "Caliburn Original Pods (2 ml)",
+      "platformKey": "Caliburn Original Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [],
+      "note": "The original model uses a dedicated 2 ml refillable pod. This page gives no resistance or cross-model cartridge fit.",
+      "source": "https://www.myuwell.com/caliburn/caliburn",
+      "deviceRoute": "?p=devices/uwell/caliburn",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn",
+      "platformRoute": "?p=platforms/caliburn-original-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G2",
+      "family": "Caliburn",
+      "platform": "Caliburn G / G2 Pods (2 ml)",
+      "platformKey": "Caliburn G / G2 Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [],
+      "coilOhms": [
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "The 2 ml G2 cartridge uses replaceable coils: 0.8Ω and 1.0Ω Caliburn G coils and the 1.2Ω G2 coil. A shared empty cartridge with the original G is unconfirmed.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g2",
+      "deviceRoute": "?p=devices/uwell/caliburn-g2",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g2",
+      "platformRoute": "?p=platforms/caliburn-g-g2-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G3",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "The specifications list G3 integrated-coil cartridges in 0.6Ω, 0.9Ω and 1.2Ω. UWELL also lists G3 on its G Pod Platform.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g3",
+      "deviceRoute": "?p=devices/uwell/caliburn-g3",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g3",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn GK3",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL lists G3 integrated-coil side-refill cartridges in 0.6Ω, 0.9Ω and 1.2Ω for the GK3.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-gk3",
+      "deviceRoute": "?p=devices/uwell/caliburn-gk3",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-gk3",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn GK3 Tenet",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "The model page identifies GPP compatibility. UWELL also names GK3 Tenet in the platform list. An exact resistance list is unconfirmed.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-gk3-tenet",
+      "deviceRoute": "?p=devices/uwell/caliburn-gk3-tenet",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-gk3-tenet",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G5 Lite KOKO",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "The model page confirms GPP compatibility and describes the 0.4Ω pod. It does not give a complete model-specific resistance list.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g5-lite-koko",
+      "deviceRoute": "?p=devices/uwell/caliburn-g5-lite-koko",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g5-lite-koko",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G5 Lite",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL presents G5 Lite and Lite SE together, confirms GPP compatibility and describes a 0.4Ω pod. Exact kit contents by market are unconfirmed.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g5-lite-g5-lite-se",
+      "deviceRoute": "?p=devices/uwell/caliburn-g5-lite",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g5-lite",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G5 Lite SE",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL names the SE on its joint G5 Lite page and in its GPP list. The joint page describes a 0.4Ω pod. Individual UK kit contents are unconfirmed.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g5-lite-g5-lite-se",
+      "deviceRoute": "?p=devices/uwell/caliburn-g5-lite-se",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g5-lite-se",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G4 Pro KOKO",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL explicitly supports both previous and upgraded GPP cartridges on the G4 Pro KOKO.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g4-pro-koko",
+      "deviceRoute": "?p=devices/uwell/caliburn-g4-pro-koko",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g4-pro-koko",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G4 Classic",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL identifies GPP cartridge compatibility for G4 Classic. The platform list does not identify individual UK kit contents.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g4-classic",
+      "deviceRoute": "?p=devices/uwell/caliburn-g4-classic",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g4-classic",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G4 Pro",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL confirms both previous and upgraded GPP cartridges on G4 Pro. It also confirms upgraded GPP cartridges fit the G3 series.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g4-pro",
+      "deviceRoute": "?p=devices/uwell/caliburn-g4-pro",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g4-pro",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G4",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL confirms previous and upgraded GPP cartridges on G4 and specifies that upgraded GPP cartridges can also be used on G3-series devices.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g4",
+      "deviceRoute": "?p=devices/uwell/caliburn-g4",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g4",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G4 Mini",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL names the Mini in its joint G4 announcement and confirms GPP compatibility. An exact Mini resistance list is unconfirmed.",
+      "source": "https://www.myuwell.com/news/new-products/CALIBURN-G4-miniG4",
+      "deviceRoute": "?p=devices/uwell/caliburn-g4-mini",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g4-mini",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G3 Pro KOKO",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "The model page states compatibility with all Caliburn G3 cartridges and describes a 0.4Ω variant.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g3-pro-koko",
+      "deviceRoute": "?p=devices/uwell/caliburn-g3-pro-koko",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g3-pro-koko",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G3 Lite KOKO",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "The model page states compatibility with all G3 cartridges and gives a 0.6Ω example.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g3-lite-koko",
+      "deviceRoute": "?p=devices/uwell/caliburn-g3-lite-koko",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g3-lite-koko",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G3 Pro",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "The G3 Pro page confirms the full G3 cartridge family and describes a 0.4Ω variant. Regional kit contents are unconfirmed.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g3-pro",
+      "deviceRoute": "?p=devices/uwell/caliburn-g3-pro",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g3-pro",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G3 Lite",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL names G3 Lite in the compatible-device list for the G Pod Platform. An exact resistance list is unconfirmed.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g3-lite",
+      "deviceRoute": "?p=devices/uwell/caliburn-g3-lite",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g3-lite",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G3 ECO",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL explicitly names G3 ECO in its G Pod Platform list. The source establishes the model's platform only.",
+      "source": "https://www.myuwell.com/g-pod-platform",
+      "deviceRoute": "?p=devices/uwell/caliburn-g3-eco",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g3-eco",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G5 KOKO",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL specifies operating ranges for 0.4Ω, 0.6Ω, 0.9Ω and 1.2Ω cartridges on the G5 KOKO and confirms GPP compatibility.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g5-koko",
+      "deviceRoute": "?p=devices/uwell/caliburn-g5-koko",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g5-koko",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G5",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "The model page identifies GPP Alpha and GPP compatibility. Its laboratory example does not identify all model-specific variants or UK kit contents.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g5",
+      "deviceRoute": "?p=devices/uwell/caliburn-g5",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g5",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G5 Pro",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "The model page identifies GPP Alpha and GPP compatibility. An exhaustive model-specific resistance list is unconfirmed.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g5-pro",
+      "deviceRoute": "?p=devices/uwell/caliburn-g5-pro",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g5-pro",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn G5 Vision",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "The model page identifies GPP Alpha and GPP compatibility. The laboratory example is not a complete resistance list.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-g5-vision",
+      "deviceRoute": "?p=devices/uwell/caliburn-g5-vision",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-g5-vision",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn Air",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL states that all GPP cartridges are compatible with the Air and identifies GPP Alpha. UK kit contents and exact device resistances are unconfirmed.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-air",
+      "deviceRoute": "?p=devices/uwell/caliburn-air",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-air",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn Air R",
+      "family": "Caliburn",
+      "platform": "Caliburn GPP Pods (2 ml)",
+      "platformKey": "Caliburn GPP Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [
+        "0.4Ω",
+        "0.6Ω",
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL confirms GPP compatibility and cites a 0.6Ω cartridge in a laboratory test. The test does not specify UK kit contents.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-air-r",
+      "deviceRoute": "?p=devices/uwell/caliburn-air-r",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-air-r",
+      "platformRoute": "?p=platforms/caliburn-gpp-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn GZ2",
+      "family": "Caliburn",
+      "platform": "",
+      "platformKey": "",
+      "platformStatus": "UNKNOWN",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [],
+      "coilOhms": [
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL lists 0.8Ω and 1.0Ω G coils and the 1.2Ω G2 coil. Its model list does not identify a shared empty-cartridge SKU.",
+      "source": "https://www.myuwell.com/caliburn/uwell-caliburn-gz2",
+      "deviceRoute": "?p=devices/uwell/caliburn-gz2",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-gz2",
+      "platformRoute": null
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn GZ2 Cyber",
+      "family": "Caliburn",
+      "platform": "",
+      "platformKey": "",
+      "platformStatus": "UNKNOWN",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [],
+      "coilOhms": [
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL lists the 0.8Ω and 1.0Ω G coils and the 1.2Ω G2 coil. The compatibility panel does not establish reciprocal fit for every cartridge.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-gz2-cyber",
+      "deviceRoute": "?p=devices/uwell/caliburn-gz2-cyber",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-gz2-cyber",
+      "platformRoute": null
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn GK2",
+      "family": "Caliburn",
+      "platform": "",
+      "platformKey": "",
+      "platformStatus": "UNKNOWN",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [],
+      "coilOhms": [
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL lists G 0.8Ω and 1.0Ω and G2 1.2Ω replaceable coils. Cross-model empty-cartridge fit remains unconfirmed.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-gk2",
+      "deviceRoute": "?p=devices/uwell/caliburn-gk2",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-gk2",
+      "platformRoute": null
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn Tenet",
+      "family": "Caliburn",
+      "platform": "",
+      "platformKey": "",
+      "platformStatus": "UNKNOWN",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [],
+      "coilOhms": [
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL lists 0.8Ω and 1.2Ω coils and compatibility with the 1.0Ω G coil. A shared empty cartridge across models is unconfirmed.",
+      "source": "https://www.myuwell.com/products/pod-system/caliburn-tenet.html",
+      "deviceRoute": "?p=devices/uwell/caliburn-tenet",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-tenet",
+      "platformRoute": null
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn Tenet KOKO",
+      "family": "Caliburn",
+      "platform": "",
+      "platformKey": "",
+      "platformStatus": "UNKNOWN",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [],
+      "coilOhms": [
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL lists 0.8Ω and 1.0Ω G coils and the 1.2Ω G2 coil. A shared empty cartridge across models is unconfirmed.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-tenet-koko",
+      "deviceRoute": "?p=devices/uwell/caliburn-tenet-koko",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-tenet-koko",
+      "platformRoute": null
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn X",
+      "family": "Caliburn",
+      "platform": "",
+      "platformKey": "",
+      "platformStatus": "UNKNOWN",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [],
+      "coilOhms": [
+        "0.8Ω",
+        "1.0Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL lists the 0.8Ω Caliburn G coil, 1.2Ω Caliburn G2 coil and optional 1.0Ω Caliburn G coil. Cross-model cartridge fit remains UNKNOWN.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-x",
+      "deviceRoute": "?p=devices/uwell/caliburn-x",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-x",
+      "platformRoute": null
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn Explorer",
+      "family": "Caliburn",
+      "platform": "",
+      "platformKey": "",
+      "platformStatus": "UNKNOWN",
+      "ohms": [],
+      "ohmsStatus": "UNKNOWN",
+      "podOhms": [],
+      "coilOhms": [
+        "0.8Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL lists G 0.8Ω and G2 1.2Ω coils for the dual-channel Explorer. Its dual cartridge has no verified cross-model fit.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-explorer",
+      "deviceRoute": "?p=devices/uwell/caliburn-explorer",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-explorer",
+      "platformRoute": null
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn A2",
+      "family": "Caliburn",
+      "platform": "Caliburn A2 Pods (2 ml)",
+      "platformKey": "Caliburn A2 Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.9Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.9Ω"
+      ],
+      "note": "UWELL specifies the 0.9Ω A2 refillable pod. The A2S 1.2Ω side-refill pod is unconfirmed for this model.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-a2",
+      "deviceRoute": "?p=devices/uwell/caliburn-a2",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-a2",
+      "platformRoute": "?p=platforms/caliburn-a2-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn A2S",
+      "family": "Caliburn",
+      "platform": "Caliburn A2 Pods (2 ml)",
+      "platformKey": "Caliburn A2 Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.9Ω",
+        "1.2Ω"
+      ],
+      "note": "UWELL lists the 1.2Ω A2S side-refill pod and explicitly supports the 0.9Ω A2 refillable pod.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-a2s",
+      "deviceRoute": "?p=devices/uwell/caliburn-a2s",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-a2s",
+      "platformRoute": "?p=platforms/caliburn-a2-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn AK2",
+      "family": "Caliburn",
+      "platform": "Caliburn A2 Pods (2 ml)",
+      "platformKey": "Caliburn A2 Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.9Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.9Ω"
+      ],
+      "note": "UWELL identifies the shared A2 cartridge and its 0.9Ω specification. A2S 1.2Ω compatibility is unconfirmed for AK2.",
+      "source": "https://www.myuwell.com/products/pod-system/caliburn-ak2.html",
+      "deviceRoute": "?p=devices/uwell/caliburn-ak2",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-ak2",
+      "platformRoute": "?p=platforms/caliburn-a2-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn A3",
+      "family": "Caliburn",
+      "platform": "Caliburn A3 Pods (2 ml)",
+      "platformKey": "Caliburn A3 Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "1.0Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.8Ω",
+        "1.0Ω"
+      ],
+      "note": "UWELL specifies the 1.0Ω A3 refillable pod for A3. The A3 family also contains 0.8Ω variants. Its own specification establishes 1.0Ω.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-a3",
+      "deviceRoute": "?p=devices/uwell/caliburn-a3",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-a3",
+      "platformRoute": "?p=platforms/caliburn-a3-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn A3S",
+      "family": "Caliburn",
+      "platform": "Caliburn A3 Pods (2 ml)",
+      "platformKey": "Caliburn A3 Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.8Ω",
+        "1.0Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.8Ω",
+        "1.0Ω"
+      ],
+      "note": "UWELL lists 0.8Ω and 1.0Ω A3S refillable pods and separately states that the A3 pod fits the A3S.",
+      "source": "https://www.myuwell.com/caliburn/uwell-caliburn-a3s",
+      "deviceRoute": "?p=devices/uwell/caliburn-a3s",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-a3s",
+      "platformRoute": "?p=platforms/caliburn-a3-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn AK3",
+      "family": "Caliburn",
+      "platform": "Caliburn A3 Pods (2 ml)",
+      "platformKey": "Caliburn A3 Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "1.0Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.8Ω",
+        "1.0Ω"
+      ],
+      "note": "UWELL specifies the 1.0Ω Caliburn A3 refillable pod for AK3.",
+      "source": "https://www.myuwell.com/products/pod-system/caliburn-ak3.html",
+      "deviceRoute": "?p=devices/uwell/caliburn-ak3",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-ak3",
+      "platformRoute": "?p=platforms/caliburn-a3-pods"
+    },
+    {
+      "brand": "Uwell",
+      "device": "Caliburn AZ3",
+      "family": "Caliburn",
+      "platform": "Caliburn A3 Pods (2 ml)",
+      "platformKey": "Caliburn A3 Pods",
+      "platformStatus": "VERIFIED",
+      "ohms": [
+        "0.8Ω",
+        "1.0Ω"
+      ],
+      "ohmsStatus": "VERIFIED",
+      "podOhms": [
+        "0.8Ω",
+        "1.0Ω"
+      ],
+      "note": "UWELL lists 0.8Ω and 1.0Ω A3 refillable pods for AZ3. Its compatibility panel names A3, A3S, AK3 and AZ3.",
+      "source": "https://www.myuwell.com/caliburn/caliburn-az3",
+      "deviceRoute": "?p=devices/uwell/caliburn-az3",
+      "compatibilityRoute": "?p=compatibility/uwell/caliburn-az3",
+      "platformRoute": "?p=platforms/caliburn-a3-pods"
+    }
+  ]
+}

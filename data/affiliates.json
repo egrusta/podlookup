@@ -1,0 +1,25 @@
+{
+  "note": "Placeholder configuration for UK retailer links. Every url is PLACEHOLDER_AFFILIATE_URL until Egidijus supplies a real UK retailer / affiliate-programme URL. While a url is a placeholder, or while enabled is false, the site renders an inactive, non-clickable slot (no outbound link). Keep text factual and non-promotional (ASA/CAP, CMA). UK solicitor review required before activating affiliate links.",
+  "enabled": false,
+  "disclosureShort": "Ad / affiliate link: we may earn a commission if you buy through this link. 18+ only.",
+  "disclosureRoute": "affiliate-disclosure",
+  "retailers": [
+    {
+      "id": "uk-retailer-1",
+      "name": "UK licensed retailer 1 (PLACEHOLDER)",
+      "url": "PLACEHOLDER_AFFILIATE_URL",
+      "active": false
+    },
+    {
+      "id": "uk-retailer-2",
+      "name": "UK licensed retailer 2 (PLACEHOLDER)",
+      "url": "PLACEHOLDER_AFFILIATE_URL",
+      "active": false
+    }
+  ],
+  "showOn": [
+    "devices",
+    "compatibility",
+    "platform"
+  ]
+}

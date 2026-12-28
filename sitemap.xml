@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- PodLookup canonical URL sitemap; updated 2026-11-06 -->
+<!-- PodLookup canonical URL sitemap; updated 2026-12-24 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://podlookup.co.uk/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://podlookup.co.uk/?p=brands/vaporesso</loc>
@@ -479,4 +479,8 @@
   <url><loc>https://podlookup.co.uk/?p=compatibility/uwell/caliburn-x</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://podlookup.co.uk/?p=devices/uwell/caliburn-explorer</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://podlookup.co.uk/?p=compatibility/uwell/caliburn-explorer</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://podlookup.co.uk/?p=privacy</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://podlookup.co.uk/?p=terms</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://podlookup.co.uk/?p=affiliate-disclosure</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://podlookup.co.uk/?p=b2b-widget</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>
